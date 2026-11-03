@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://broomstick.stoatworks-labs.com/sitemap.xml

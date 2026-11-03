@@ -4,8 +4,51 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no" />
     <meta name="theme-color" content="#04050e" />
-    <meta name="description" content="A witch on a broomstick, a forest at night, and trees that were there first. Tap to fly." />
-    <title>Broomstick</title>
+    <meta name="description" content="A flappy-bird game for Halloween: fly a witch on a broomstick, with a cat riding behind, through a forest at night. Free in your browser, on a phone or a desktop, with nothing to install." />
+    <title>Broomstick — A witch, a broom, and trees that were there first</title>
+    <link rel="canonical" href="https://broomstick.stoatworks-labs.com/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Stoatworks Labs" />
+    <meta property="og:title" content="Broomstick — A witch, a broom, and trees that were there first" />
+    <meta property="og:description" content="A flappy-bird game for Halloween: fly a witch on a broomstick, with a cat riding behind, through a forest at night. Free in your browser, on a phone or a desktop, with nothing to install." />
+    <meta property="og:url" content="https://broomstick.stoatworks-labs.com/" />
+    <meta property="og:image" content="https://stoatworks-labs.com/thumbs/broomstick.png" />
+    <meta property="og:image:width" content="1280" />
+    <meta property="og:image:height" content="720" />
+    <meta property="og:image:alt" content="Broomstick" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "VideoGame",
+        "@id": "https://broomstick.stoatworks-labs.com#app",
+        "name": "Broomstick",
+        "url": "https://broomstick.stoatworks-labs.com",
+        "description": "A flappy-bird game for Halloween: fly a witch on a broomstick, with a cat riding behind, through a forest at night. Free in your browser, on a phone or a desktop, with nothing to install.",
+        "genre": "Arcade",
+        "gamePlatform": "Web browser",
+        "applicationCategory": "GameApplication",
+        "operatingSystem": "Any (runs in a web browser)",
+        "isAccessibleForFree": true,
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "GBP"
+        },
+        "author": {
+          "@id": "https://stoatworks-labs.com/#organization",
+          "@type": "Organization",
+          "name": "Stoatworks Labs",
+          "url": "https://stoatworks-labs.com/"
+        },
+        "publisher": {
+          "@id": "https://stoatworks-labs.com/#organization"
+        },
+        "sameAs": [
+          "https://github.com/stoatworks-labs/broomstick"
+        ]
+      }
+    </script>
     <style>
       html,
       body {
@@ -60,8 +103,16 @@
         inset: 0;
         display: grid;
         place-items: center;
+        overflow: auto;
         color: #f3ecd2;
         font: 20px Georgia, serif;
+      }
+      noscript div {
+        max-width: 34em;
+        padding: 24px;
+      }
+      noscript a {
+        color: #ffc23a;
       }
     </style>
   </head>
@@ -74,7 +125,14 @@
         <g class="off"><path d="M16 9l5 6" /><path d="M21 9l-5 6" /></g>
       </svg>
     </button>
-    <noscript>Broomstick needs JavaScript. The witch insists.</noscript>
+    <noscript>
+      <div>
+        <h1>Broomstick</h1>
+        <p>A flappy-bird game for Halloween, drawn entirely with Test Card's Halloween art. Fly a witch on a broomstick, with a cat riding behind, through a forest at night, between a dead tree growing up from the floor and one hanging down from the canopy. Tap, click or press Space to flap.</p>
+        <p>It runs in the browser with nothing to install, on a phone or a desktop, and nothing leaves the page. It does need JavaScript. The witch insists.</p>
+        <p><a href="https://github.com/stoatworks-labs/broomstick">Source on GitHub</a> · <a href="https://stoatworks-labs.com/">Stoatworks Labs</a></p>
+      </div>
+    </noscript>
     <script type="module" src="/src/main.ts"></script>
   </body>
 </html>
